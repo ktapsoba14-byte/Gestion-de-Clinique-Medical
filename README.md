@@ -1,59 +1,274 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# 🏥 Système de Gestion de Clinique Médicale
 
 <p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
+  <strong>Une application web moderne et dynamique pour la gestion complète d'une clinique médicale</strong>
+  <br />
+  <a href="#fonctionnalités"><strong>Explore les fonctionnalités »</strong></a>
 </p>
 
-## About Laravel
+---
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+## 📋 Vue d'ensemble
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+Bienvenue dans **Gestion de Clinique Médicale**, une solution complète et intuitive conçue pour moderniser la gestion administrative et médicale des cliniques. Cette application web dynamique offre une interface professionnelle pour gérer les rendez-vous, les dossiers patients, le personnel médical et bien plus encore.
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+### ✨ Caractéristiques principales
 
-## Learning Laravel
+- 👨‍⚕️ **Gestion des médecins et personnel**
+- 👥 **Gestion des patients et dossiers médicaux**
+- 📅 **Système de rendez-vous avancé**
+- 💊 **Suivi des consultations et prescriptions**
+- 📊 **Tableaux de bord et rapports**
+- 🔐 **Authentification et contrôle d'accès sécurisé**
+- 📱 **Interface responsive et conviviale**
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework. You can also check out [Laravel Learn](https://laravel.com/learn), where you will be guided through building a modern Laravel application.
+---
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+## 🛠️ Stack Technologique
 
-## Laravel Sponsors
+### Backend
+- **Framework** : [Laravel 12](https://laravel.com) - Framework PHP moderne et puissant
+- **Base de données** : Support flexible (SQLite, MySQL, PostgreSQL)
+- **ORM** : Eloquent pour les opérations de base de données
+- **Authentication** : [Laravel Sanctum](https://laravel.com/docs/sanctum)
+- **Frontend Framework** : [Livewire 3](https://livewire.laravel.com) pour l'interactivité en temps réel
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+### Frontend
+- **CSS Framework** : [Tailwind CSS 3.4](https://tailwindcss.com)
+- **UI Plugins** : 
+  - `@tailwindcss/forms` pour les formulaires stylisés
+  - `@tailwindcss/typography` pour les contenus texte
+- **Bundler** : [Vite 7](https://vitejs.dev) pour un build ultra-rapide
+- **Admin Dashboard** : [AdminLTE 3](https://adminlte.io)
 
-### Premium Partners
+### Outils de développement
+- **Testing** : PHPUnit & Pest
+- **Code Quality** : Pint (Laravel Code Style Fixer)
+- **Logging** : Pail (Laravel Log Viewer)
+- **Container** : Laravel Sail (Docker)
 
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
+---
 
-## Contributing
+## 📦 Installation
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+### Prérequis
 
-## Code of Conduct
+- PHP 8.2 ou supérieur
+- Composer
+- Node.js et npm
+- SQLite, MySQL ou PostgreSQL
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+### Étapes d'installation
 
-## Security Vulnerabilities
+1. **Cloner le repository**
+```bash
+git clone https://github.com/ktapsoba14-byte/Gestion-de-Clinique-Medical.git
+cd Gestion-de-Clinique-Medical
+```
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+2. **Installer les dépendances PHP**
+```bash
+composer install
+```
 
-## License
+3. **Configurer l'environnement**
+```bash
+cp .env.example .env
+php artisan key:generate
+```
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+4. **Installer les dépendances Node.js**
+```bash
+npm install
+```
+
+5. **Configurer la base de données**
+
+Éditez le fichier `.env` et configurez votre base de données :
+```env
+DB_CONNECTION=sqlite
+# ou
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=clinique_medicale
+DB_USERNAME=root
+DB_PASSWORD=
+```
+
+6. **Exécuter les migrations**
+```bash
+php artisan migrate
+```
+
+7. **Compiler les assets frontend**
+```bash
+npm run build
+```
+
+8. **Démarrer l'application**
+```bash
+php artisan serve
+```
+
+L'application sera accessible à `http://localhost:8000`
+
+### Installation rapide (une commande)
+
+```bash
+composer run setup
+```
+
+Cette commande exécute automatiquement :
+- Installation des dépendances Composer
+- Copie du fichier `.env`
+- Génération de la clé d'application
+- Migrations de la base de données
+- Installation des dépendances npm
+- Build des assets frontend
+
+---
+
+## 🚀 Utilisation
+
+### Mode Développement
+
+Pour développer avec rechargement automatique :
+
+```bash
+npm run dev
+```
+
+Cela démarre :
+- Serveur Laravel (`php artisan serve`)
+- Queue listener pour les jobs en arrière-plan
+- Pail pour surveiller les logs
+- Vite dev server pour le frontend
+
+### Mode Production
+
+```bash
+npm run build
+php artisan migrate --force
+```
+
+---
+
+## 📁 Structure du Projet
+
+```
+Gestion-de-Clinique-Medical/
+├── app/              # Code applicatif (Models, Controllers, Services)
+├── bootstrap/        # Fichiers de démarrage
+├── config/           # Fichiers de configuration
+├── database/         # Migrations et seeders
+├── public/           # Fichiers publics (CSS, JS, images)
+│   └── admin/        # Theme AdminLTE
+├── resources/        # Vues Blade, assets non compilés
+├── routes/           # Définition des routes
+├── storage/          # Fichiers générés et uploads
+├── tests/            # Tests automatisés
+├── composer.json     # Dépendances PHP
+├── package.json      # Dépendances JavaScript
+└── vite.config.js    # Configuration Vite
+```
+
+---
+
+## 🧪 Tests
+
+Exécuter la suite de tests :
+
+```bash
+composer test
+```
+
+Ou avec Pest directement :
+
+```bash
+php artisan test
+```
+
+---
+
+## 🔐 Sécurité
+
+- ✅ Authentification sécurisée avec Sanctum
+- ✅ Protection CSRF sur tous les formulaires
+- ✅ Validation des entrées utilisateur
+- ✅ Chiffrement des données sensibles
+- ✅ Gestion des permissions par rôles
+
+### Signaler une vulnérabilité
+
+Si vous découvrez une faille de sécurité, veuillez envoyer un email plutôt que d'utiliser l'issue tracker.
+
+---
+
+## 📚 Documentation
+
+Pour plus de détails sur chaque fonctionnalité, consultez :
+
+- [Documentation Laravel](https://laravel.com/docs)
+- [Documentation Livewire](https://livewire.laravel.com)
+- [Documentation Tailwind CSS](https://tailwindcss.com/docs)
+- [Documentation AdminLTE](https://adminlte.io)
+
+Voir également le fichier `CLAUDE.md` pour les instructions spécifiques au projet.
+
+---
+
+## 🤝 Contribution
+
+Les contributions sont les bienvenues ! Pour contribuer :
+
+1. Fork le projet
+2. Créez une branche pour votre fonctionnalité (`git checkout -b feature/AmazingFeature`)
+3. Commitez vos changements (`git commit -m 'Add some AmazingFeature'`)
+4. Poussez vers la branche (`git push origin feature/AmazingFeature`)
+5. Ouvrez une Pull Request
+
+Veuillez consulter [CONTRIBUTING.md](CONTRIBUTING.md) pour les directives détaillées.
+
+---
+
+## 📝 Licence
+
+Ce projet est licencié sous la Licence MIT - voir le fichier [LICENSE](LICENSE) pour plus de détails.
+
+---
+
+## 👨‍💻 Auteur
+
+Créé par **ktapsoba14-byte**
+
+- GitHub: [@ktapsoba14-byte](https://github.com/ktapsoba14-byte)
+- Repository: [Gestion-de-Clinique-Medical](https://github.com/ktapsoba14-byte/Gestion-de-Clinique-Medical)
+
+---
+
+## 📞 Support
+
+Avez-vous des questions ou besoin d'aide ? 
+
+- 📧 Créez une [issue](https://github.com/ktapsoba14-byte/Gestion-de-Clinique-Medical/issues)
+- 💬 Consultez les [discussions](https://github.com/ktapsoba14-byte/Gestion-de-Clinique-Medical/discussions)
+
+---
+
+## 🗺️ Feuille de route
+
+- [ ] Module de facturation et paiements
+- [ ] Système de notification par SMS/Email
+- [ ] Export de rapports (PDF, Excel)
+- [ ] Mobile App (React Native)
+- [ ] Intégration avec les fournisseurs de pharmacie
+- [ ] Historique patient avancé
+
+---
+
+<p align="center">
+  <strong>Fait avec ❤️ pour la santé</strong>
+  <br />
+  <sub>© 2026 Gestion de Clinique Médicale. Tous droits réservés.</sub>
+</p>
